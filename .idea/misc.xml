@@ -7,10 +7,11 @@
         <option value="$PROJECT_DIR$/2023/pom.xml" />
         <option value="$PROJECT_DIR$/2024/pom.xml" />
         <option value="$PROJECT_DIR$/2025/pom.xml" />
+        <option value="$PROJECT_DIR$/2026/pom.xml" />
       </list>
     </option>
   </component>
-  <component name="ProjectRootManager" version="2" languageLevel="JDK_25" default="true" project-jdk-name="openjdk-25" project-jdk-type="JavaSDK">
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_27" default="true" project-jdk-name="27" project-jdk-type="JavaSDK">
     <output url="file://$PROJECT_DIR$/out" />
   </component>
 </project>
