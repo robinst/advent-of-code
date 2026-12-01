@@ -20,3 +20,5 @@ My inputs are in a private repository that is expected to be in the root of
 this repository under `input`. It would be nice to also store the expected
 answers there so that it could run against other user's inputs and answers,
 but that's not done yet.
+
+Using [advent-of-code-data](https://github.com/wimglenn/advent-of-code-data) to download inputs.
