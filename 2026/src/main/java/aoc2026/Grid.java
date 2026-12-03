@@ -62,6 +62,10 @@ public class Grid<T> {
     return new GridWithStart<>(new Grid<>(map, cellBounds.build(), gridBounds.build()), start);
   }
 
+  public boolean contains(Pos pos) {
+    return cells.containsKey(pos);
+  }
+
   public T getOrDefault(Pos pos, T defaultValue) {
     return cells.getOrDefault(pos, defaultValue);
   }
