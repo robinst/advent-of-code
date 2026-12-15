@@ -108,5 +108,6 @@ public class Grid<T> {
       }
       System.out.println();
     }
+    System.out.println();
   }
 }

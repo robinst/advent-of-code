@@ -35,6 +35,15 @@ enum Direction {
     };
   }
 
+  Direction flip() {
+    return switch (this) {
+      case UP -> DOWN;
+      case RIGHT -> LEFT;
+      case DOWN -> UP;
+      case LEFT -> RIGHT;
+    };
+  }
+
   /**
    * @return possible new directions with a 90-degree turn
    */
